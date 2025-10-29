@@ -1,0 +1,7 @@
+com\mycompany\modulos_login\resources\JakartaEE10Resource.class
+com\mycompany\modulos_login\UserDAO.class
+com\mycompany\modulos_login\Login.class
+com\mycompany\modulos_login\User.class
+com\mycompany\modulos_login\JakartaRestConfiguration.class
+com\mycompany\modulos_login\rs.class
+com\mycompany\modulos_login\Register.class
